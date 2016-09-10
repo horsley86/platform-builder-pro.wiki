@@ -1,4 +1,4 @@
-###Welcome to the platform-builder-pro wiki! 
+###Welcome to the Platform Builder Pro wiki! 
 
 If you are new to using Platform Builder Pro, then start with reading up on how to [create platforms](https://github.com/horsley86/platform-builder-pro/wiki/Creating-Platforms).
 
