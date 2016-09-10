@@ -18,3 +18,7 @@ Click the 'Create New' button. In the project hierarchy you should now see a new
 ![](http://renderedturkey.com/content/images/2016/09/platform_container.PNG)
 
 There are a few GameObjects here, which we will go over:
+  * **Platform_Container**: use this to move and rotate the platform
+  * **Platform**: the platform, with the mesh, renderer, collider.
+  * **Section_1**: the first section in a platform. A section contains all the points that make the shape of the platform.
+  * **Point_0**: the first point in a section. 
