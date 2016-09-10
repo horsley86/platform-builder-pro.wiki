@@ -11,3 +11,10 @@ There are three UI items here:
   * **Documentation button**: when clicked, it will open a browser page to this wiki.
   * **Material selector**: use this to add a default material to platforms yet to be created.
   * **Create New button**: when clicked, this will create a new platform GameObject in the scene view.
+
+
+Click the 'Create New' button. In the project hierarchy you should now see a new GameObject called Platform_Container:
+
+![](http://renderedturkey.com/content/images/2016/09/platform_container.PNG)
+
+There are a few GameObjects here, which we will go over:
