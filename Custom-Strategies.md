@@ -1,1 +1,1 @@
-Please check out my post on how to create your own Platform Builder Pro plugins on the Rendered Turkey blog here: <a href="http://renderedturkey.com/platform-builder-pro-extending-the-tool/" target="_blank">http://renderedturkey.com/platform-builder-pro-extending-the-tool/</a>
+Please check out my post on how to create your own Platform Builder Pro plugins on the Rendered Turkey blog here: http://renderedturkey.com/platform-builder-pro-extending-the-tool/
