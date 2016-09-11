@@ -1,1 +1,1 @@
-How to create your own strategy
+Please check out my post on how to create your own Platform Builder Pro plugins on the Rendered Turkey blog here: http://renderedturkey.com/platform-builder-pro-extending-the-tool/
