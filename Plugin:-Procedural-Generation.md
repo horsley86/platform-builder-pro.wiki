@@ -1,7 +1,7 @@
 # What it Does
 This plugin allows you to click a button and it will generate a random platform for you. There are options to play with, like the number of sections, and horizontal and vertical frequency.
 
-The first step is to create the first section of a platform. Please see the [Creating Platforms](https://github.com/horsley86/platform-builder-pro/wiki/Creating-Platforms) wiki page to learn how to create the first section of a platform.
+The first step is to create the first section of a platform. Please see the [Creating Platforms](https://github.com/horsley86/platform-builder-pro/wiki/Creating-Platforms) wiki page and follow **steps 1 - 4** to learn how to create the first section of a platform.
 
 After the first section of the platform is created, then you can use the tool below (found in Window > Platform Builder)
 
