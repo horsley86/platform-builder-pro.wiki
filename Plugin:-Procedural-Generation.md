@@ -1,4 +1,4 @@
-# What it Does
+# Using The Procedural Generation Plugin
 This plugin allows you to click a button and it will generate a random platform for you. There are options to play with, like the number of sections, and horizontal and vertical frequency.
 
 The first step is to create the first section of a platform. Please see the [Creating Platforms](https://github.com/horsley86/platform-builder-pro/wiki/Creating-Platforms) wiki page and follow **steps 1 - 4** to learn how to create the first section of a platform.
