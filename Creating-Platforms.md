@@ -1,4 +1,4 @@
-The first thing to do is to make sure you have the custom window opened: Window -> Platform Builder
+The first thing to do is to make sure you have the custom window opened: _Window -> Platform Builder_
 
 There are three UI items here:
   * **Documentation button**: when clicked, it will open a browser page to this wiki.
